@@ -1,0 +1,29 @@
+<html>
+<body>
+<script>
+    const person = {
+    name: "Alice",
+    age: 30,
+    city: "New York"
+  };
+
+   document.write("<b>Using for-in loop:</b><br>");
+  for (let key in person) {
+    document.write(key + ": " + person[key] + "<br>");
+  }
+
+    document.write("<br><b>Using forEach loop:</b><br>");
+  Object.keys(person).forEach(function(key) {
+    document.write(key + ": " + person[key] + "<br>");
+  });
+
+ 
+  document.write("<br><b>Using for-of loop:</b><br>");
+  for (let [key, value] of Object.entries(person)) {
+    document.write(key + ": " + value + "<br>");
+  }
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<html>
+<body>
+<script>
+	var d = new Date();
+
+	document.write("Original Date (toString): " + d.toString() + "<br><br>");
+
+	
+	document.write("Date String: " + d.toDateString() + "<br>");
+
+	
+	document.write("Time String: " + d.toTimeString() + "<br>");
+
+	
+	document.write("ISO String: " + d.toISOString() + "<br>");
+
+	
+	document.write("Year: " + d.getFullYear() + "<br>");
+
+	
+	document.write("Month (0-11): " + d.getMonth() + "<br>");
+
+	
+	document.write("Date of Month: " + d.getDate() + "<br>");
+
+	
+	document.write("Day of Week (0-Sunday): " + d.getDay() + "<br>");
+
+	
+	document.write("Hours: " + d.getHours() + "<br>");
+
+	
+	document.write("Minutes: " + d.getMinutes() + "<br>");
+
+	
+	document.write("Seconds: " + d.getSeconds() + "<br>");
+
+	
+	document.write("Milliseconds: " + d.getMilliseconds() + "<br>");
+
+	
+	document.write("Timestamp (milliseconds since 1970): " + d.getTime() + "<br>");
+
+	document.write("Current Timestamp (Date.now()): " + Date.now() + "<br>");
+
+	
+	d.setFullYear(2025, 11, 25);
+	document.write("Changed Date (setFullYear to Dec 25, 2025): " + d.toDateString() + "<br>");
+
+	document.write("Locale String: " + d.toLocaleString() + "<br>");
+
+</script>
+</body>
+</html>

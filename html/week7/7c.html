@@ -1,0 +1,59 @@
+<html>
+<body>
+<script>
+	var a=[10,20,30,50,40];
+	document.write(a+"<br>");
+	document.write(a.length+"<br>");
+
+	
+	a.push(60);
+	document.write(a+"<br>");
+
+
+	a.pop();
+	document.write(a+"<br>");
+
+
+	a.unshift(12);
+	document.write(a+"<br>");
+
+
+	a.shift();
+	document.write(a+"<br>");
+
+
+	a.reverse();
+	document.write(a+"<br>");
+
+	var numbers = [1, 2, 3, 4, 5];
+	var middle = numbers.slice(0, 3); 
+	document.write(middle+"<br>");
+
+	var arr1 = [1, 2];
+	var arr2 = [3, 4];
+	var combined = arr1.concat(arr2); 
+	document.write(combined+"<br>");
+
+	a.sort()
+	document.write("sorted"+a+"<br>");
+
+	a.splice(2, 1, 97); 
+	document.write(a+"<br>");
+
+	document.write(a.join(" | ")+"<br>");
+	
+	document.write(a.indexOf(99)+"<br>");
+
+	document.write(a.lastIndexOf(50)+"<br>");
+
+	var b=a.map(n=>n*3);
+	document.write(b+"<br>");
+
+	var c=a.filter(n=>n>5);
+	document.write(c+"<br>");
+
+	document.write(a.includes(50));
+
+</script>
+</body>
+</html>

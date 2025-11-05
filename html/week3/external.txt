@@ -1,0 +1,12 @@
+1️⃣ Create an external CSS file called style.css:
+
+/* style.css - External CSS */
+h1 {
+    color: green;  /* Selector: h1, Property: color, Value: green */
+    text-align: center;  /* Selector: h1, Property: text-align, Value: center */
+}
+
+p.external {
+    font-size: 18px;  /* Selector: p.external, Property: font-size, Value: 18px */
+    color: purple;    /* Selector: p.external, Property: color, Value: purple */
+}
